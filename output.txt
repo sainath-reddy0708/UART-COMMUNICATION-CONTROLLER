@@ -1,0 +1,3 @@
+Transmitted Data = A5
+Received Data    = A5
+TEST PASSED
