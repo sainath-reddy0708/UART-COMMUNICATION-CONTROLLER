@@ -1,0 +1,6 @@
+Clock Frequency : 50000000 Hz
+Baud Rate       : 9600
+Data Width      : 8 bits
+Start Bit       : 0
+Stop Bit        : 1
+Input Data      : A5
